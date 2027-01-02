@@ -2,8 +2,8 @@
 title: "Real Analysis Notes"
 collection: publications
 category: notes
-permalink: /publication/Real_Analysis_Notes_Combined
+permalink: /publication/Real-Analysis-Notes
 date: 2027-01-02
-paperurl: '/files/Real_Analysis_Notes_Combined.pdf'
+paperurl: '/files/Real-Analysis-Notes.pdf'
 ---
 Notes on Real Analysis.
